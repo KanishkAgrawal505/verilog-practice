@@ -1,0 +1,14 @@
+*.vcd
+*.log
+*.jou
+*.zip
+.Xil/
+db/
+incremental_db/
+output_files/
+*.runs/
+*.cache/
+*.scs
+*.lib
+*.lef
+*.gds
